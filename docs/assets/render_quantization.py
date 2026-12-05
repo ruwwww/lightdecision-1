@@ -116,7 +116,7 @@ for line, color in stats:
 
 fig.text(0.06, 0.022,
          "RTX 5060 Ti 16 GB · sm_120 · PyTorch 2.13   |   "
-         "github.com/LightDecision/lightdecision-1 (PR #3)   |   "
+         "github.com/ruwwww/lightdecision-1   |   "
          "HF: ruwwww/lightdecision-1-4b-w4a8-convrot",
          fontsize=8.6, color=MUTED, ha="left")
 
